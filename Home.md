@@ -10,7 +10,7 @@ Welcome to the RDS wiki!
 
 记录了对文中的一些名词的详细解释。
 
-- [军械库](https://github.com/TechOtakupoi233/ShiroProject/blob/master/%E5%86%9B%E6%A2%B0%E5%BA%93.md)
+- [军械库]
 
 记录了故事中出现的各类武器装备的数据资料。
 
